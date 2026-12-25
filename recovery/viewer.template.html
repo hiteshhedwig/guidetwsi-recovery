@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122937">
+<title>Where a smaller view helps · GuideTWSI · Hitesh Kumar</title>
+<style>
+:root{--ink:#132e3c;--faint:#506775;--paper:#f3f5f4;--rule:#d6e1e1;--teal:#006d64;--rust:#99401e;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Lato","Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main,header div{max-width:1170px;margin:auto;padding:0 25px}
+header{background:#132e3c;color:white}
+header div{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:47px;font-size:14px}
+header strong{font-size:12px;letter-spacing:1.7px;color:#92e7d6}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,3.5vw,44px);line-height:1.12;letter-spacing:-1.45px;margin:25px 0 8px}
+.lead{color:var(--faint);max-width:850px;font-size:17px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:22px 0;line-height:1.3}
+.metrics div{border-top:2px solid #bfcfcf;padding-top:7px}
+.metrics div:first-child{border-color:var(--teal);color:var(--teal)}
+.metrics b{font-size:clamp(23px,2.1vw,30px);letter-spacing:-.7px;font-variant-numeric:tabular-nums;display:block}
+.metrics span,footer,small{font-size:14px;color:var(--faint)}
+.panel{background:#fff;border-radius:14px;box-shadow:0 1px 4px #0f30400d;border:1px solid var(--rule);overflow:hidden}
+.tools,.controls,.pager,.legend,nav,.rightHead{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.tools,.rightHead{justify-content:space-between}
+.tools{padding:14px 18px;border-bottom:1px solid var(--rule)}
+.controls label,.eyebrow{font-size:11px;letter-spacing:1.2px;font-weight:bold;color:var(--faint);text-transform:uppercase}
+button,select{font:inherit;font-size:14px;cursor:pointer;border:1px solid #bfd0d1;border-radius:7px;background:#fff;color:var(--ink);padding:7px 12px;font-weight:600;min-height:36px;max-width:100%}
+button:hover,select:hover{background:#edf6f4}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #df7b37;outline-offset:3px}
+.pager span{font:14px var(--mono);min-width:68px;text-align:center}
+.pager button{font-size:19px;padding:0 12px}
+.body{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(280px,1fr)}
+.view,aside{padding:18px}
+.view{border-right:1px solid var(--rule)}
+nav{gap:4px;margin-bottom:12px}
+nav button{padding:5px 11px;min-height:30px;border-color:transparent}
+nav [aria-pressed="true"]{background:#173746;color:#fff}
+canvas{display:block;width:100%;background:#163442;aspect-ratio:16/9;border-radius:6px}
+.legend{font-size:13px;color:var(--faint);margin-top:11px;gap:14px;line-height:1.35}
+.legend i{width:11px;height:11px;border-radius:3px;display:inline-block;margin-right:5px}
+aside{display:flex;flex-direction:column;gap:13px;padding:21px 23px}
+h2{font-size:24px;letter-spacing:-.6px}
+.tag{font:bold 12px var(--mono);background:#dcf4ef;color:var(--teal);border-radius:5px;padding:5px 8px}
+.tag.warn{background:#ffebdb;color:var(--rust)}
+dl{margin:0;font-size:15px}
+dl div{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:9px 0;border-bottom:1px solid #e6eded}
+dt{color:var(--faint)} dd{margin:0;font:bold 15px var(--mono);text-align:right}
+#note{font-size:15px;line-height:1.45}
+.switch{display:flex;align-items:center;gap:8px;font-size:14px;margin-top:auto;cursor:pointer;color:var(--teal);font-weight:600}
+input{width:17px;height:17px;accent-color:var(--teal)}
+aside small{font-size:13px}
+details{margin:17px 0 12px;color:var(--faint);font-size:15px;max-width:910px}
+summary{cursor:pointer;font-weight:700;color:var(--ink)}
+details p{margin:8px 0}
+a{color:var(--teal)}
+footer{margin:12px 0 32px}
+@media(max-width:850px){.body{display:block}.view{border-right:0;border-bottom:1px solid var(--rule)}.tools,.controls{gap:8px}.metrics{grid-template-columns:1fr 1fr}aside{padding:16px}.tools{padding:12px}.controls{width:100%;justify-content:space-between}.pager{justify-content:space-between;width:100%}.view{padding:12px}main,header div{padding:0 14px}nav button{padding:4px 7px}.metrics span{font-size:13px}}
+@media(max-width:470px){header div{font-size:12px}header strong{font-size:10px;letter-spacing:.8px}.lead{font-size:15px}.controls select{width:100%;font-size:14px}.legend{gap:8px}.metrics b{font-size:22px}.metrics{margin:16px 0;gap:10px}.metrics span{line-height:1.2}nav button{font-size:13px}.controls label{display:none}}
+</style>
+</head>
+<body>
+<header><div><strong>GUIDETWSI &nbsp; / &nbsp; OFFLINE STUDY</strong><span>Hitesh Kumar</span></div></header>
+<main>
+<h1>When a smaller view finds the paving</h1>
+<p class="lead">If the original detector returns an empty mask, check the image for repeating texture. If the check passes, try the same weights once at half resolution.</p>
+<div class="metrics">
+<div><b>80.54 → 84.51%</b><span>Mean foreground IoU · 1,059 frames</span></div>
+<div><b>46 of 149</b><span>Empty frames recovered at IoU ≥ 0.5</span></div>
+<div><b>41 → 44</b><span>Activations on 312 background crops</span></div>
+<div><b>7.96 → 8.89 ms</b><span>Mean per frame · RTX 3060 Laptop</span></div>
+</div>
+<section class="panel" aria-label="Frame explorer">
+<div class="tools">
+<div class="controls"><label for="group">Inspect</label><select id="group" aria-label="Example group">
+<option value="hit">Recovered frames · 46</option>
+<option value="bad">Lowest-row error above 20 px · 2</option>
+<option value="interior">Recovered with an interior edge · 8</option>
+<option value="empty">Still empty · 103</option>
+<option value="lost">Missed because of the texture check · 4</option>
+<option value="newcrop">New background detections · 3</option>
+<option value="blocked">Background detections filtered out · 3</option>
+<option value="all">All originally empty frames · 149</option>
+</select></div>
+<div class="pager"><button id="prev" aria-label="Previous example">←</button><span id="pos"></span><button id="next" aria-label="Next example">→</button></div>
+</div>
+<div class="body">
+<div class="view">
+<nav aria-label="Display"><button data-mode="error" aria-pressed="true">Overlap</button><button data-mode="rgb" aria-pressed="false">RGB</button><button data-mode="gt" aria-pressed="false">Reference</button><button data-mode="pred" aria-pressed="false">Prediction</button></nav>
+<canvas width="640" height="360" id="image" role="img" aria-label="Frame and segmentation errors"></canvas>
+<div id="legend" class="legend"></div>
+</div>
+<aside aria-live="polite">
+<div class="rightHead"><span id="label" class="eyebrow"></span><span class="tag" id="state"></span></div>
+<h2 id="heading"></h2>
+<dl>
+<div><dt>Original mask</dt><dd>Empty</dd></div>
+<div><dt>Texture score</dt><dd id="texture"></dd></div>
+<div><dt>Half-size pass</dt><dd id="decision"></dd></div>
+<div><dt>Foreground IoU</dt><dd id="iou"></dd></div>
+<div><dt>Lowest-row error</dt><dd id="edge"></dd></div>
+</dl>
+<p id="note"></p>
+<label class="switch"><input type="checkbox" id="bypass"> Show an unconditional half-size retry</label>
+<small>The switch affects this example only. The numbers at the top always describe the texture-checked method.</small>
+</aside>
+</div>
+</section>
+<details><summary>How to read this experiment</summary>
+<p>Each frame contains tactile paving. The first pass uses the public YOLO11n-seg weights at width 640 and confidence 0.25. Existing detections are preserved. A peak normalized autocorrelation of at least 0.12 at offsets of 40–96 pixels allows one retry at width 320, with the same confidence. Both masks are mapped to 640 × 360 before scoring.</p>
+<p>Use the arrow buttons or left and right keys. The viewer includes every initially empty frame in the comparison blocks, plus the six background crops that triggered a half-size detection without the check. The original model activated on 41 other crops. The retry added three more. The crops are enlarged regions outside annotations. They cannot measure false stops on a robot.</p>
+<p>Foreground IoU measures shared area divided by combined area. Signed row error is prediction minus reference. A positive error places the nearest pixel lower in the image. For 38 of 46 recoveries the reference reaches the final two rows. Of the eight others, only three are within ten pixels. No controller was tested.</p>
+<p>An earlier pilot evaluated the original checkpoint across the whole dataset. The new retry was developed on separate ID blocks and selected using validation results. Nearby frames can share locations, and one block supplied 17 of the 46 recoveries.</p>
+</details>
+<footer>Independent analysis · Images and annotations by Hwang et al. from <a href="https://www.kaggle.com/datasets/guidedogrobot/guidetwsi">RDome-2K</a> · <a href="https://arxiv.org/pdf/2603.07060#page=7">Paper §VII</a> · <a href="https://github.com/DARoSLab/GuideTWSI">Original checkpoint</a></footer>
+</main>
+<script type="application/json" id="records">__EVIDENCE__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), data=JSON.parse($("records").textContent);
+const canvas=$("image"), ctx=canvas.getContext("2d",{willReadFrequently:true});
+const isFrame=r=>r.kind==="frame", has=r=>r.candidate.length>0, hit=r=>isFrame(r)&&r.passGate&&r.rawIoU>=.5;
+const filters={hit,bad:r=>hit(r)&&Math.abs(r.py-r.y)>20,interior:r=>hit(r)&&r.y<358,
+empty:r=>isFrame(r)&&(!r.passGate||!has(r)),lost:r=>isFrame(r)&&!r.passGate&&has(r),
+newcrop:r=>!isFrame(r)&&r.passGate,blocked:r=>!isFrame(r)&&!r.passGate,all:isFrame};
+let group=data.filter(hit), idx=group.findIndex(r=>r.id===211), mode="error", sequence=0;
+if(idx<0)idx=0;
+const paint=[[0,0,0],[24,209,169],[255,132,54],[174,142,255]];
+const text=["","Overlap","Extra pixels","Missed pixels"];
+function binary(runs){const a=new Uint8Array(640*360);for(let i=0;i<runs.length;i+=2)a.fill(1,runs[i],runs[i+1]);return a;}
+function show(){
+ const r=group[idx], tried=r.passGate||$("bypass").checked, fired=tried&&has(r), frame=isFrame(r);
+ const edge=fired&&frame?r.py-r.y:null;
+ $("pos").textContent=(idx+1)+" / "+group.length;
+ $("heading").textContent=(frame?"Frame ":"Crop from ")+String(r.id).padStart(4,"0");
+ $("label").textContent="Block "+r.block+(frame?" · RDome-2K":" · background");
+ $("texture").textContent=r.texture.toFixed(3)+(r.passGate?" ≥ 0.12":" < 0.12");
+ $("decision").textContent=!tried?"Skipped":fired?"Mask returned":"Empty";
+ $("iou").textContent=frame?(fired?r.rawIoU.toFixed(3):"0.000"):"No target";
+ $("edge").textContent=edge===null?"—":(edge>0?"+":"")+edge+" px";
+ $("state").textContent=frame?(fired?(Math.abs(edge)>20?"Edge error":"Recovered"):"Missed"):(fired?"Trigger":"Filtered");
+ $("state").className="tag"+((frame?(!fired||Math.abs(edge)>20):fired)?" warn":"");
+ $("note").textContent=!frame?(fired?"This crop has no labeled paving. The half-size pass still produced a mask.":"The texture check suppressed a background mask. Turn on the unconditional retry to see it."):
+ !tried?(has(r)?"The texture check also rejected this useful mask. Switch on the unconditional retry to inspect the trade-off.":"The image failed the texture check. The unconditional retry was empty too."):
+ !fired?"The smaller view also missed this example. The colored area is the reference.":Math.abs(edge)>20?"The overlap is good, but the estimate extends "+Math.abs(edge)+" pixels "+(edge>0?"below":"above")+" the reference. The row error matters for the robot.":r.y>=358?"The reference touches the bottom two rows. A small row error here is weak evidence for accurate localization.":"The lowest labeled pixel is at row "+r.y+". The new mask reaches row "+r.py+" of 359.";
+ const ticket=++sequence, im=new Image();
+ im.onload=()=>{
+  if(ticket!==sequence)return;
+  ctx.drawImage(im,0,0,640,360);
+  const truth=binary(r.truth), pred=binary(tried?r.candidate:[]);
+  const p=ctx.getImageData(0,0,640,360);
+  if(mode!=="rgb")for(let j=0;j<truth.length;j++){
+    const k=mode==="gt"?(truth[j]?1:0):mode==="pred"?(pred[j]?1:0):pred[j]?(truth[j]?1:2):(truth[j]?3:0);
+    if(k){const alpha=k===1?.45:.83;for(let c=0;c<3;c++)p.data[4*j+c]=Math.round((1-alpha)*p.data[4*j+c]+alpha*paint[k][c]);}
+  }
+  ctx.putImageData(p,0,0);
+  $("legend").innerHTML=mode==="rgb"?"Original detector input":mode==="error"?[1,2,3].map(k=>'<span><i style="background:rgb('+paint[k].join(",")+')"></i>'+text[k]+'</span>').join(""):mode==="gt"?(frame?"Reference mask":"No labeled pavement in the crop"):(fired?"Predicted mask":"No mask returned");
+  canvas.dataset.example=r.kind+"-"+r.id;
+  canvas.dataset.mode=mode;
+  canvas.setAttribute("aria-label",$("heading").textContent+" · "+$("state").textContent+" · "+mode);
+ };
+ im.src=r.src;
+}
+function step(d){idx=(idx+d+group.length)%group.length;show();}
+$("next").onclick=()=>step(1);$("prev").onclick=()=>step(-1);
+$("group").onchange=()=>{group=data.filter(filters[$("group").value]);idx=0;$("bypass").checked=false;show();};
+$("bypass").onchange=show;
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;document.querySelectorAll("nav button").forEach(q=>q.setAttribute("aria-pressed",String(q===b)));show();});
+document.addEventListener("keydown",e=>{if(e.target.tagName==="SELECT"||e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();step(e.key==="ArrowLeft"?-1:1);}});
+show();
+</script>
+</body></html>

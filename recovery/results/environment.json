@@ -1,0 +1,14 @@
+{
+  "python": "3.9.19",
+  "torch": "2.7.0+cu126",
+  "ultralytics": "8.3.163",
+  "numpy": "1.26.4",
+  "opencv": "4.9.0",
+  "weights": "79f0bb39a354dd66d367bb5b97184df626c85f91568456e099e49a8cdbfcd878",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "external": [
+    "0a523b4727a3e9f6240c7a6e00e195295b5d3e48",
+    "ed57c2d96754e6c7d105805cd29aeeb3a799f267"
+  ],
+  "pilot_mask_check": true
+}

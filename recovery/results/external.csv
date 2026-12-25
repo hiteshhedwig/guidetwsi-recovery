@@ -1,0 +1,226 @@
+source,surface,arm,n,flags,additional,gate
+pavements,all,base,300,50,0,157
+pavements,asphalt,base,50,0,0,21
+pavements,cobblestone,base,50,21,0,8
+pavements,concrete,base,50,2,0,18
+pavements,concrete plates,base,50,0,0,49
+pavements,paving stones,base,50,7,0,41
+pavements,sett,base,50,20,0,20
+pavements,all,low10,300,68,18,157
+pavements,asphalt,low10,50,0,0,21
+pavements,cobblestone,low10,50,30,9,8
+pavements,concrete,low10,50,3,1,18
+pavements,concrete plates,low10,50,1,1,49
+pavements,paving stones,low10,50,10,3,41
+pavements,sett,low10,50,24,4,20
+pavements,all,low05,300,79,29,157
+pavements,asphalt,low05,50,1,1,21
+pavements,cobblestone,low05,50,33,12,8
+pavements,concrete,low05,50,4,2,18
+pavements,concrete plates,low05,50,1,1,49
+pavements,paving stones,low05,50,12,5,41
+pavements,sett,low05,50,28,8,20
+pavements,all,top10,300,68,18,157
+pavements,asphalt,top10,50,0,0,21
+pavements,cobblestone,top10,50,30,9,8
+pavements,concrete,top10,50,3,1,18
+pavements,concrete plates,top10,50,1,1,49
+pavements,paving stones,top10,50,10,3,41
+pavements,sett,top10,50,24,4,20
+pavements,all,checked_top10,300,57,7,157
+pavements,asphalt,checked_top10,50,0,0,21
+pavements,cobblestone,checked_top10,50,21,0,8
+pavements,concrete,checked_top10,50,2,0,18
+pavements,concrete plates,checked_top10,50,1,1,49
+pavements,paving stones,checked_top10,50,10,3,41
+pavements,sett,checked_top10,50,23,3,20
+pavements,all,small320,300,53,3,157
+pavements,asphalt,small320,50,0,0,21
+pavements,cobblestone,small320,50,21,0,8
+pavements,concrete,small320,50,3,1,18
+pavements,concrete plates,small320,50,1,1,49
+pavements,paving stones,small320,50,8,1,41
+pavements,sett,small320,50,20,0,20
+pavements,all,checked_small320,300,52,2,157
+pavements,asphalt,checked_small320,50,0,0,21
+pavements,cobblestone,checked_small320,50,21,0,8
+pavements,concrete,checked_small320,50,2,0,18
+pavements,concrete plates,checked_small320,50,1,1,49
+pavements,paving stones,checked_small320,50,8,1,41
+pavements,sett,checked_small320,50,20,0,20
+pavements,all,small416,300,53,3,157
+pavements,asphalt,small416,50,0,0,21
+pavements,cobblestone,small416,50,21,0,8
+pavements,concrete,small416,50,3,1,18
+pavements,concrete plates,small416,50,0,0,49
+pavements,paving stones,small416,50,9,2,41
+pavements,sett,small416,50,20,0,20
+pavements,all,checked_small416,300,52,2,157
+pavements,asphalt,checked_small416,50,0,0,21
+pavements,cobblestone,checked_small416,50,21,0,8
+pavements,concrete,checked_small416,50,2,0,18
+pavements,concrete plates,checked_small416,50,0,0,49
+pavements,paving stones,checked_small416,50,9,2,41
+pavements,sett,checked_small416,50,20,0,20
+pavements,all,small512,300,61,11,157
+pavements,asphalt,small512,50,0,0,21
+pavements,cobblestone,small512,50,25,4,8
+pavements,concrete,small512,50,3,1,18
+pavements,concrete plates,small512,50,0,0,49
+pavements,paving stones,small512,50,11,4,41
+pavements,sett,small512,50,22,2,20
+pavements,all,checked_small512,300,56,6,157
+pavements,asphalt,checked_small512,50,0,0,21
+pavements,cobblestone,checked_small512,50,21,0,8
+pavements,concrete,checked_small512,50,2,0,18
+pavements,concrete plates,checked_small512,50,0,0,49
+pavements,paving stones,checked_small512,50,11,4,41
+pavements,sett,checked_small512,50,22,2,20
+pavements,all,gray,300,53,3,157
+pavements,asphalt,gray,50,1,1,21
+pavements,cobblestone,gray,50,22,1,8
+pavements,concrete,gray,50,3,1,18
+pavements,concrete plates,gray,50,0,0,49
+pavements,paving stones,gray,50,7,0,41
+pavements,sett,gray,50,20,0,20
+pavements,all,checked_gray,300,50,0,157
+pavements,asphalt,checked_gray,50,0,0,21
+pavements,cobblestone,checked_gray,50,21,0,8
+pavements,concrete,checked_gray,50,2,0,18
+pavements,concrete plates,checked_gray,50,0,0,49
+pavements,paving stones,checked_gray,50,7,0,41
+pavements,sett,checked_gray,50,20,0,20
+pavements,all,mirror,300,63,13,157
+pavements,asphalt,mirror,50,0,0,21
+pavements,cobblestone,mirror,50,26,5,8
+pavements,concrete,mirror,50,4,2,18
+pavements,concrete plates,mirror,50,0,0,49
+pavements,paving stones,mirror,50,11,4,41
+pavements,sett,mirror,50,22,2,20
+pavements,all,gated,300,56,6,157
+pavements,asphalt,gated,50,0,0,21
+pavements,cobblestone,gated,50,21,0,8
+pavements,concrete,gated,50,2,0,18
+pavements,concrete plates,gated,50,0,0,49
+pavements,paving stones,gated,50,11,4,41
+pavements,sett,gated,50,22,2,20
+pavements,all,small32010,300,54,4,157
+pavements,asphalt,small32010,50,0,0,21
+pavements,cobblestone,small32010,50,21,0,8
+pavements,concrete,small32010,50,3,1,18
+pavements,concrete plates,small32010,50,1,1,49
+pavements,paving stones,small32010,50,9,2,41
+pavements,sett,small32010,50,20,0,20
+pavements,all,checked_small32010,300,53,3,157
+pavements,asphalt,checked_small32010,50,0,0,21
+pavements,cobblestone,checked_small32010,50,21,0,8
+pavements,concrete,checked_small32010,50,2,0,18
+pavements,concrete plates,checked_small32010,50,1,1,49
+pavements,paving stones,checked_small32010,50,9,2,41
+pavements,sett,checked_small32010,50,20,0,20
+pavements,all,small41610,300,54,4,157
+pavements,asphalt,small41610,50,0,0,21
+pavements,cobblestone,small41610,50,21,0,8
+pavements,concrete,small41610,50,3,1,18
+pavements,concrete plates,small41610,50,0,0,49
+pavements,paving stones,small41610,50,9,2,41
+pavements,sett,small41610,50,21,1,20
+pavements,all,checked_small41610,300,53,3,157
+pavements,asphalt,checked_small41610,50,0,0,21
+pavements,cobblestone,checked_small41610,50,21,0,8
+pavements,concrete,checked_small41610,50,2,0,18
+pavements,concrete plates,checked_small41610,50,0,0,49
+pavements,paving stones,checked_small41610,50,9,2,41
+pavements,sett,checked_small41610,50,21,1,20
+pavements,all,small51210,300,74,24,157
+pavements,asphalt,small51210,50,1,1,21
+pavements,cobblestone,small51210,50,31,10,8
+pavements,concrete,small51210,50,3,1,18
+pavements,concrete plates,small51210,50,3,3,49
+pavements,paving stones,small51210,50,11,4,41
+pavements,sett,small51210,50,25,5,20
+pavements,all,checked_small51210,300,62,12,157
+pavements,asphalt,checked_small51210,50,0,0,21
+pavements,cobblestone,checked_small51210,50,21,0,8
+pavements,concrete,checked_small51210,50,2,0,18
+pavements,concrete plates,checked_small51210,50,3,3,49
+pavements,paving stones,checked_small51210,50,11,4,41
+pavements,sett,checked_small51210,50,25,5,20
+pavements,all,gray10,300,57,7,157
+pavements,asphalt,gray10,50,1,1,21
+pavements,cobblestone,gray10,50,22,1,8
+pavements,concrete,gray10,50,5,3,18
+pavements,concrete plates,gray10,50,1,1,49
+pavements,paving stones,gray10,50,7,0,41
+pavements,sett,gray10,50,21,1,20
+pavements,all,checked_gray10,300,54,4,157
+pavements,asphalt,checked_gray10,50,0,0,21
+pavements,cobblestone,checked_gray10,50,21,0,8
+pavements,concrete,checked_gray10,50,4,2,18
+pavements,concrete plates,checked_gray10,50,1,1,49
+pavements,paving stones,checked_gray10,50,7,0,41
+pavements,sett,checked_gray10,50,21,1,20
+pavements,all,mirror10,300,73,23,157
+pavements,asphalt,mirror10,50,1,1,21
+pavements,cobblestone,mirror10,50,29,8,8
+pavements,concrete,mirror10,50,5,3,18
+pavements,concrete plates,mirror10,50,2,2,49
+pavements,paving stones,mirror10,50,13,6,41
+pavements,sett,mirror10,50,23,3,20
+pavements,all,gated10,300,63,13,157
+pavements,asphalt,gated10,50,1,1,21
+pavements,cobblestone,gated10,50,22,1,8
+pavements,concrete,gated10,50,2,0,18
+pavements,concrete plates,gated10,50,2,2,49
+pavements,paving stones,gated10,50,13,6,41
+pavements,sett,gated10,50,23,3,20
+roads,all,base,155,4,0,7
+roads,cracks,base,155,4,0,7
+roads,all,low10,155,5,1,7
+roads,cracks,low10,155,5,1,7
+roads,all,low05,155,7,3,7
+roads,cracks,low05,155,7,3,7
+roads,all,top10,155,5,1,7
+roads,cracks,top10,155,5,1,7
+roads,all,checked_top10,155,4,0,7
+roads,cracks,checked_top10,155,4,0,7
+roads,all,small320,155,4,0,7
+roads,cracks,small320,155,4,0,7
+roads,all,checked_small320,155,4,0,7
+roads,cracks,checked_small320,155,4,0,7
+roads,all,small416,155,4,0,7
+roads,cracks,small416,155,4,0,7
+roads,all,checked_small416,155,4,0,7
+roads,cracks,checked_small416,155,4,0,7
+roads,all,small512,155,4,0,7
+roads,cracks,small512,155,4,0,7
+roads,all,checked_small512,155,4,0,7
+roads,cracks,checked_small512,155,4,0,7
+roads,all,gray,155,6,2,7
+roads,cracks,gray,155,6,2,7
+roads,all,checked_gray,155,5,1,7
+roads,cracks,checked_gray,155,5,1,7
+roads,all,mirror,155,5,1,7
+roads,cracks,mirror,155,5,1,7
+roads,all,gated,155,4,0,7
+roads,cracks,gated,155,4,0,7
+roads,all,small32010,155,5,1,7
+roads,cracks,small32010,155,5,1,7
+roads,all,checked_small32010,155,5,1,7
+roads,cracks,checked_small32010,155,5,1,7
+roads,all,small41610,155,4,0,7
+roads,cracks,small41610,155,4,0,7
+roads,all,checked_small41610,155,4,0,7
+roads,cracks,checked_small41610,155,4,0,7
+roads,all,small51210,155,5,1,7
+roads,cracks,small51210,155,5,1,7
+roads,all,checked_small51210,155,4,0,7
+roads,cracks,checked_small51210,155,4,0,7
+roads,all,gray10,155,7,3,7
+roads,cracks,gray10,155,7,3,7
+roads,all,checked_gray10,155,5,1,7
+roads,cracks,checked_gray10,155,5,1,7
+roads,all,mirror10,155,5,1,7
+roads,cracks,mirror10,155,5,1,7
+roads,all,gated10,155,4,0,7
+roads,cracks,gated10,155,4,0,7
